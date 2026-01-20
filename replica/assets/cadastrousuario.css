@@ -1,0 +1,643 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+}
+
+body{
+    background-color: #f5f5f7;
+}
+main{
+    display: flex;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5vh;
+}
+
+.logo > p{
+    font-size: 1.5vw;
+}
+
+div > #gestao{
+    color: #f59e0b;
+
+
+}
+
+p{
+    margin-left: 1vw;
+    font-size: 2vw;
+}
+
+img{
+    width: 40px;
+    border-radius: 20%;
+}
+
+aside{
+    padding: 2vw;
+    background-color: #0f1729;
+    height: 134,5vh;
+    color: #fff;
+    width: 20vw;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  margin: 15% auto;
+  border-radius: 8px;
+  color:#000;
+}
+
+.modal-content > p{
+    font-size: small;
+    text-align: center;
+    margin-bottom: 3vh;
+}
+
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  color: #000;
+}
+
+input:hover{
+    color: #f00;
+}
+
+input:focus{
+    outline: 2px solid #1e3fa6;
+}
+
+.senha{
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    align-items: center;
+}
+
+.required{
+    color: red;
+}
+
+.checkbox{
+    display: flex;
+    align-items: center;
+    margin-top: 1vh;
+    margin-bottom: 2vh;
+    gap: 0.5vw;
+}
+
+#redefinir{
+    background-color:#1e3fa6;
+    color:#f59e0b;
+    padding: 2px;
+    border-radius: 5px;
+    margin-right: 1vw;
+}
+.requisito{
+    background-color: #eeeaea;
+    border-radius: 10px;
+    margin: 1vw;
+    width: 100%;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 1vw;
+    color: #ccc;
+}
+
+.requisito >h4{
+font-size: small;
+}
+
+.requisito >h6{
+    font-size: small;
+}
+
+.alterarSenha{
+    display: flex;
+    margin-top: 80%;
+    background: none;
+    color: #fff
+}
+.alterarSenha:hover{
+    cursor: pointer;
+    color: #f59e0b;
+}
+
+.checkbox-container {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    gap: 12px;
+    margin-top: 15px;
+    width: auto;
+
+}
+
+/* Container do switch */
+.switch {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 1vw;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+}
+
+
+
+/* Esconde o checkbox padrão */
+.switch input {
+    display: none;
+    width: 80vw;
+    
+}
+
+/* Fundo do switch */
+.slider {
+    position: relative;
+    width: 42px;
+    height: 22px;
+    background-color: #ccc;
+    border-radius: 22px;
+    transition: 0.3s;
+}
+
+/* Bolinha */
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: 0.3s;
+}
+
+/* Quando estiver marcado */
+.switch input:checked + .slider {
+    background-color: #f59e0b;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+/* Texto */
+.texto {
+    user-select: none;
+}
+
+.ativar{
+    
+    background-color:#ffeac59d;
+    border-radius: 10px;
+    border: 2px solid #f59e0b;
+    height: 10vh;
+    width: 75vw;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-left: 15px;
+}
+
+.ativador{
+    margin-top: auto;
+}
+
+
+a{
+    text-decoration: none;
+
+}
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.opcao{
+    display:flex;
+    align-items: center;   
+}
+
+.cabecario{
+    display: flex;
+    justify-content: end;
+    background: #fff;
+    padding: 1vw;
+    align-items: center;
+
+    border-top: 2px solid #ccccccc7;
+    border-bottom: 2px solid #ccccccc7;
+}
+
+
+#notifica{
+    font-size: 2vw;
+    margin-right: 3vw;
+}
+
+#usuario{
+    font-size: 3vw;
+    color: #1e3fa6;
+    }
+.cabecario > p{
+    font-size: small;
+    margin-left: 0.5vw;
+}
+
+.inicio{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 1vw;
+    margin-top: 2vh;
+    margin-bottom: 5vh;
+}
+
+#simbolo{
+    background-color: #1e3fa6;
+    color: #f59e0b;
+    border-radius: 30%;
+    padding: 10px;
+    font-size: 2vw;
+    margin-right: 1vw;
+}
+
+.bloco{
+    margin-right: 14.4vw;
+    height: 7vh;
+}
+
+.comum{
+    background: #f59e0b;
+    border-radius:10px;
+    padding: 1vw;
+    color: #fff;
+}
+section{
+    width: 100%;
+}
+
+form{
+    margin-left: 3vw;
+}
+
+.caixa{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 150vw;
+    margin-left: 1vw;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    height: 90vh;
+}
+
+
+.tudo{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.caixacadastro{
+    display: flex;
+    background-color: #1e3fa6;
+    color: #fff;
+    margin-top: 2vh;
+    margin-left: 1vw;
+    padding: 2vw;
+}
+
+.caixaa{
+    margin-top: 10vh;
+    margin-left: 1vw;
+    gap: 5vw;
+    margin-right: 5vw;
+}
+
+.caixab{
+    margin-top: 10vh;
+    margin-right: 1vh;
+    gap: 5vw;
+}
+
+.caixaa > input{
+     width: 35vw;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0.5vw;
+    margin-bottom: 1vh;
+}
+
+.caixab > input{
+     width: 35vw;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0.5vw;
+    margin-bottom: 1vh;
+}
+
+.opcao:hover{
+    cursor: pointer;
+    background-color: blue;
+    border-radius: 5px;
+    gap: 5px;
+    height: 3vh;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.butocadastro{
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+    margin-top: 5vh;
+    margin-right:0;
+    background: #1e3fa6;
+    color: #fff;
+    padding: 1vw;
+    border-radius: 10px;
+}
+
+.cadastro{
+margin-right: 1vw;
+}
+#cadastro{
+    font-size: 1.5vw;
+    color: rgb(0, 170, 255);
+}
+
+#cadastro0{
+
+    font-size: 2vw;
+    background-color: #00f;
+    border-radius: 20%;
+    padding: 0.5vw;
+    margin: 0.5vw;
+}
+
+h3{
+    font-size:2vw;
+    
+}
+
+h5{
+    color: #fff;
+    font-size: 1vw;
+    margin-left: 1vw;
+    text-transform: capitalize;
+}
+
+h6{
+    font-size: 1.5vw;
+}
+
+#gestao{
+    color: #fff;
+}
+
+/* secção cadastrar usuário comum*/
+
+#sessao{
+    width: 80%;
+}
+
+#ativar{
+    width: 70vw;
+}
+
+.voltar{
+    position: absolute;
+    margin-top: -8vh;
+    margin-left: 1vw;
+    background:#1e3fa6;
+    color: #f5f5f7;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+#tudo{
+    gap: 1vw;
+    margin: auto;
+    text-align: center;
+}
+
+
+#mens{
+    position: fixed;
+    display: flex;
+    justify-self: end;
+    margin-top: 40vh;
+    font-size: small;
+    color:#4CAF50 ;
+}
+
+
+#caixaa{
+
+    margin-left: 1vw;
+    width: 30vw;
+}
+
+#caixaa > input{
+    width: 35vw;
+    
+}
+
+
+@media(min-width: 344px) and (max-width: 1024px){
+
+    h3{
+        font-size: 3vw;
+    }
+
+    .inicio{
+        display:flex;
+        flex-direction: row;
+    }
+
+    .bloco{
+        margin-top: auto;
+        margin-bottom: -3vh;
+    }
+
+    #simbolo{
+        font-size: 4vw;
+        height: auto;
+        width: auto;
+        background-color: #1e3fa6;
+        padding: 10px;
+    }
+
+    aside{
+    height: auto;
+    }
+
+    .alterarSenha{
+        font-size: 2vw;
+    }
+
+    /* usuario cumum */
+
+    #caixaa > input{
+        width: 70vw;
+    }
+    #caixab > input{
+        width: 70vw;
+    }
+
+    #caixaa{
+        width: 70vw;
+        
+    }
+
+    #caixab{
+        margin-left: 0;
+    }
+
+    #tudo{
+      text-align: center;
+        
+    }
+
+    #ativar{
+        height: 4vh;
+    }
+
+    .caixa{
+        display:flex;
+        flex-direction: column;   
+        height: auto;
+
+    }
+
+    .caixaa{
+        margin-top: 1vh;
+        margin-left: auto;
+    }
+
+    .caixab{
+        margin-top: 1vh;
+        margin-left: 2.5vw;
+    }
+
+    .tudo{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+.checkbox-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;    
+    }
+
+    .ativar{
+        width: 100%;
+        height: 7vh;
+    }
+
+
+
+    .logo > img{
+        width: 20px
+    }
+
+    .switch{
+        height: 6vh;
+    }
+
+    .switch > input{
+        width: 50vw;
+    }
+
+    .caixaa > input{
+        width: 70vw;
+    }
+    .caixab > input{
+        width: 70vw;
+    }
+
+
+ 
+
+    #notifica{
+        font-size: 4vw;
+    }
+    #usuario{
+        font-size: 8vw;
+
+    }
+    .caixacadastro{
+        margin-top: 1px;
+    }
+    .inicio{
+        margin-bottom: 1vh;
+    }
+    .comum{
+        font-size: small;
+        font-size: 2vw;
+        height: auto;
+        margin: 1vw;
+    }
+
+    /* CADASTRO DE USUÁRIO COMUM*/
+
+    .voltar{
+        position:absolute;
+        margin-top: -5vh;
+        padding: 2px;
+        font-size: small;
+    }
+
+    #caixaa{
+        text-align: center;
+        
+    }
+    #ativar{
+        height: 7vh;
+    
+    }
+
+    #inicio{
+     
+    }
+    }
+
+
+

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/cadastrousuario.css">
+    <link rel="icon" href="/imagens/logo.jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <title>Usuário comum</title>
+</head>
+<body>
+    <main>
+
+        <aside >
+            <div class="logo">
+                <img src="/imagens/logo.jpeg" alt="logo"><P>ControlSafe</P>
+            </div>
+            <br><br>
+         <div class="opcao">
+                <i id="gestao" class="ri-group-line"></i><a href="/cadastroususario.html"><h5>Gestão de usuário</h5></a>
+            </div>
+            <br>
+            <div class="opcao">
+                <i class="ri-thumb-up-line"></i><a href="./cadastroepi.html"><h5>Cadastro de EPIs</h5></a> 
+            </div>  
+            <br>             
+            <div class="opcao">
+                <i class="ri-survey-line"></i><a href="./gerensolicitaepi.html"><h5>gerenciar solicitações</h5></a> 
+            </div class="opcao">        
+                    <br>
+                    <div class="opcao">
+                        <i class="ri-box-3-line"></i><a href="./entregadevolu.html"><h5>registrar entrega/devolução</h5> </a>
+                    </div> 
+                    <br>        
+        <div class="opcao">
+            <i class="ri-dashboard-line"></i><a href="./relatorios.html"><h5>relatório</h5></a> 
+        </div>
+                <br>
+        <div class="opcao">
+            <i class="ri-graduation-cap-line"></i><a href="./treinamento.html"><h5>Treinamentos</h5></a>
+        </div>        
+        <br>
+        <div class="opcao">
+            <i class="ri-group-line"></i><a href="./desativar.html"><h5>Desativar usuário</h5></a>
+        </div>
+<button class="alterarSenha" onclick="abrirModal()">Alterar senha</button>
+ <div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">&times;</span>
+ <div class="senha"><i id="redefinir" class="ri-shield-keyhole-line"></i><h2>Redefinir Senha</h2>
+ </div>   
+    <p>Atualize sua senha para manter sua conta segura</p>
+<form action="">
+    <label for="">Senha Atual<span class="required">*</span></label>
+    <input required type="text" placeholder="Digite sua senha atual"/>
+    <br>
+    <label for="">Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Digite a nova senha">
+    <br>
+    <label for="">Confirmar Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Confirme sua nova senha">
+    <div class="requisito"><h4>Requisitos de Segurança</h4><br>
+        <h6>* Mínimo de 6 carácteres</h6>
+   </div>
+    
+    <button  type="submit" class="btn"><i class="ri-shield-keyhole-line"></i>Redefinir Senha</button>
+</form>
+  </div>
+</div>
+            </aside>
+
+             <section id="sessao">
+                <div class="cabecario">
+                    <i id="notifica" class="ri-notification-2-line"></i>
+                    <i id="usuario" class="ri-account-circle-2-fill"></i><p>Master<br>sistema
+                    </p>
+                </div>
+                            
+                <div id="inicio" class="inicio">
+                    <i id="simbolo" class="ri-shield-check-line"></i>
+                    <div class="bloco">
+                        <h3>Gestão de usuários e permissões - Master</h3>
+                        <h6>Cadastre usuários e defina suas permissões de acesso ao sistema</h6>
+                 </div>
+
+                 </div>
+                <div class="caixacadastro">
+                    <i id="cadastro0" class="ri-user-add-line"></i>
+                    <div class="cadastro">
+                        <h3>Cadastro de usuário comum</h3>
+                        <p id="cadastro">Preencha os dados do novo usuário comum</p>
+                    </div>
+                </div>
+                
+              
+                <div id="caixa" class="caixa">
+                    <form class="formulario" action="" method="post">
+                        <div id="tudo" class="tudo">                            
+                            <div id="caixaa" class="caixaa">  
+                            <label for="">Nome Completo</label><br>
+                            <input type="text" name="nome" required placeholder="digite o nome comppleto">
+                            <br>
+                            <label for="">E-mail ou nº de Matricula</label><br>
+                            <input type="email" name="email" required placeholder="admin@controlsafe.com ou 12345">
+                            <br>
+                            <label for="">Cargo</label><br>
+                            <input type="text" name="cargo" required placeholder="ex: gerente de segurança">
+                            <br>
+                        </div>
+                        <div id="caixab" class="caixab">
+                            <label for="">CPF</label><br>
+                            <input type="text" name="cpf" required placeholder="000.000.000-00">
+                            <br>
+                            <label for="">Setor</label><br>
+                            <input type="text" name="setor" required placeholder="ex: segurança do trabalho">
+                            <br>
+                            <label for="">Senha</label><br>
+                            <input type="password" name="senha" required placeholder="*******">
+                        </div>
+                       </div>
+      <div id="conteiner" class="checkbox-container">
+        <div id="ativar" class="ativar">
+            <label class="switch">
+                <span class="texto">Cadastrar EPI's</span>
+                <input type="checkbox" name="permissoes[]" value="usuarios">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div id="ativar" class="ativar">    
+            <label class="switch">
+                <span>Gerenciar / Editar EPI's</span> 
+                <input type="checkbox" name="permissoes[]" value="relatorios">                
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div id="ativar" class="ativar">    
+            <label class="switch">
+                <span class="texto">Gerenciar Solicitações de EPI's</span>
+                <input type="checkbox" name="permissoes[]" value="config">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="ativador">
+            <button class="butocadastro"><i class="ri-user-add-line"></i>  Cadastrar usuário comum</button>
+        </div>
+</div>
+
+                        </form>
+                </div>
+</section>
+           
+</main>
+<script src="/script/cadastrousuario.js"></script>
+</body>
+</html>

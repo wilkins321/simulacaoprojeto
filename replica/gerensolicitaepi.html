@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"rel="stylesheet"/>
+    <link rel="stylesheet" href="./assets/cadastrousuario.css">
+    <link rel="icon" href="/imagens/logo.jpeg">
+    <link rel="stylesheet" href="./assets/gerensolicita.css">
+    <title>Gerenciar solicitações</title>
+</head>
+<body>
+    <main>
+
+        <aside >
+            <div class="logo">
+                <img src="./imagens/logo.jpeg" alt="logo"><P>ControlSafe</P>
+            </div>
+            <br><br>
+        <div class="opcao">
+                <i id="gestao" class="ri-group-line"></i><a href="./cadastroususario.html"><h5>Gestão de usuário</h5></a>
+            </div>
+            <br>
+            <div class="opcao">
+                <i class="ri-thumb-up-line"></i><a href="./cadastroepi.html"><h5>Cadastro de EPIs</h5></a> 
+            </div>  
+            <br>             
+            <div class="opcao">
+                <i class="ri-survey-line"></i><a href="./gerensolicitaepi.html"><h5>gerenciar solicitações</h5></a> 
+            </div class="opcao">        
+                    <br>
+                    <div class="opcao">
+                        <i class="ri-box-3-line"></i><a href="./entregadevolu.html"><h5>registrar entrega/devolução</h5> </a>
+                    </div> 
+                    <br>        
+        <div class="opcao">
+            <i class="ri-dashboard-line"></i><a href="./relatorios.html"><h5>relatório</h5></a> 
+        </div>
+                <br>
+        <div class="opcao">
+            <i class="ri-graduation-cap-line"></i><a href="./treinamento.html"><h5>Treinamentos</h5></a>
+        </div>        
+        <br>
+        <div class="opcao">
+            <i class="ri-group-line"></i><a href="./desativar.html"><h5>Desativar usuário</h5></a>
+        </div>
+<button class="alterarSenha" onclick="abrirModal()">Alterar senha</button>
+ <div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">&times;</span>
+ <div class="senha"><i id="redefinir" class="ri-shield-keyhole-line"></i><h2>Redefinir Senha</h2>
+ </div>   
+    <p>Atualize sua senha para manter sua conta segura</p>
+<form action="">
+    <label for="">Senha Atual<span class="required">*</span></label>
+    <input required type="text" placeholder="Digite sua senha atual"/>
+    <br>
+    <label for="">Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Digite a nova senha">
+    <br>
+    <label for="">Confirmar Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Confirme sua nova senha">
+    <div class="requisito"><h4>Requisitos de Segurança</h4><br>
+        <h6>* Mínimo de 6 carácteres</h6>
+   </div>
+    
+    <button  type="submit" class="btn"><i class="ri-shield-keyhole-line"></i>Redefinir Senha</button>
+</form>
+  </div>
+</div>
+            </aside>
+            <section>
+                
+                <div class="cabecario">
+                    <i id="notifica" class="ri-notification-2-line"></i>
+                    <i id="usuario" class="ri-account-circle-2-fill"></i><p>Master<br>sistema
+                    </p>
+                </div>
+                <div id="solicitado">
+                    <div class="topo">
+                        <i id="ia" class="ri-inbox-unarchive-line"></i>
+                        <div class="nomes">
+                            <h1>EPIs Solicitados</h1>
+                            <p>Analise e aprove solicitações de Equipamentos de Proteção Individual</p>
+                        </div>
+                    </div>
+
+
+                    <div id="geral">
+                    <div id="card1" class="card total">
+                            <div class="recuar">
+                                <p id="totals">Total de Solicitações</p>
+                            </div>
+                            <i id="iconeTotal" class="ri-box-3-line"></i>
+                <span id="total">1</span>
+            </div>
+            
+            <div id="card2" class="card pendente">
+                <div class="recuar">
+                    <p id="totalp">Pendentes</p>
+                </div>
+                <i id="iconePendente" class="ri-time-line"></i>
+                <span id="pendentes">1</span>
+            </div>
+            
+            <div id="card3" class="card aprovado">
+                <div class="recuar">
+                    <p id="totala">Aprovadas</p>  
+                </div>
+                <i id="iconeAprovado" class="ri-checkbox-circle-line"></i>
+                <span id="aprovadas">0</span>
+            </div>
+            
+            <div id="card4" class="card recusado">
+                <div class="recuar">
+                    <p id="totalr">Recusadas</p>
+                </div>
+                <i id="iconeRecusado" class="ri-close-circle-line"></i>
+                <span id="recusadas">0</span>
+            </div>
+        </div>
+        </div>
+        
+        <div class="pesquisa">
+            <div class="buscar">
+                <i id="iconePesquisar" class="ri-search-line"></i>
+                <input  type="search" class="barraPesquisa" placeholder="Buscar funcionário..">
+            </div>
+
+            <div class="buscar">
+                <i id="iconeFiltrar" class="ri-filter-line"></i>
+                <form action="" method="post">
+                    <select id="filtroStatus" name="status">
+                        <option value="">Todas as solicitações</option>
+                        <option value="pendentes">Pendentes</option>
+                        <option value="aprovadas">Aprovadas</option>
+                        <option value="recusadas">Recusadas</option>
+                    </select>
+                </form>
+            </div>
+        </div>
+        
+        <div class="solicitacao-card" data-status="pendente" 
+     data-nome="Wilkins Lacerda " 
+     id="solicitacao-1">
+            
+            <div class="header">
+             <p>Funcionário (a): <strong>Wilkins Lacerda</strong></p>
+                </span>
+                    <!--<p>Por: <?= $row['id_funcionario_aprovacao'] ?></p>-->
+                </div>
+                
+                <div class="info">
+        <p>ID: 1</p>
+        <p>Setor: Produção</p>
+        <p>• Solicitado em: 21/01/2026</p>
+                </div>
+                
+                <div class="conteudo">
+                    <div class="metade">
+            <p class="claro">EPI: Capacete</p>
+            <p class="claro">Lote: 2233</p>
+            <p class="claro">Justificativa: Segurança</p>
+        </div>
+                        
+                         <div class="metade">
+            <p class="claro">Validade: 12/2027</p>
+            <p class="claro">CA: 12345</p>
+            <p class="claro motivo-texto" id="motivoTexto-1"></p>
+         </div>
+                    </div><br>
+                    
+                    <div class="metade">
+                        <div class="itens">
+                            <p class="claro">Validade do EPI</p>
+                        </div>
+                        <div class="itens">
+                            <p class="claro">CA (Certificado de Aprovação)</p>
+                            
+                        </div>
+                        
+                        <div id="">
+                            <p class="claro">Motivo da Recusa</p>  
+                        </div>
+
+                    </div>    
+                </div>
+                </div>
+                
+                <div id="divRecusa-1" class="divRecusa" style="display:none">
+                
+                    <textarea id="motivo-1" placeholder="Digite o motivo da recusa..."></textarea>
+                    
+                    <div class="botoesRecusa">
+                        <button onclick="cancelarRecusa(1)"
+                        class="buttonRecusar"  type="button">Cancelar
+                    </button>
+                    
+                    
+                    <button
+                        onclick="salvarRecusa(1)"
+                         class="buttonAprovar" type="button">Salvar
+                        </button>
+                    </div>
+                    
+                </div>           
+                
+                <div id="botoes-1" class="botoes">
+                    <button onclick="mostrarRecusa(1)" 
+                    class="buttonRecusar"   type="button">Recusar
+                    <i id="iconeR" class="ri-close-circle-line"></i>
+                </button>                
+                
+                <button onclick="aprovarSolicitacao(1)"
+                class="buttonAprovar" type="button">Aprovar 
+                <i id="iconeA" class="ri-checkbox-circle-line"></i>
+            </button>
+        </div><br>
+              <div class="solicitacao-card" data-status="pendente" 
+     data-nome="maize Costa" 
+     id="solicitacao-2">
+            
+            <div class="header">
+             <p>Funcionário (a): <strong>Maize Costa</strong></p>
+                </span>
+                    <!--<p>Por: <?= $row['id_funcionario_aprovacao'] ?></p>-->
+                </div>
+                
+                <div class="info">
+        <p>ID: 2</p>
+        <p>Setor: Administração</p>
+        <p>• Solicitado em: 20/01/2026</p>
+                </div>
+                
+                <div class="conteudo">
+                    <div class="metade">
+            <p class="claro">EPI: Luva de seda</p>
+            <p class="claro">Lote: 2233</p>
+            <p class="claro">Justificativa: Segurança</p>
+        </div>
+                        
+                         <div class="metade">
+            <p class="claro">Validade: 12/2027</p>
+            <p class="claro">CA: 12345</p>
+            <p class="claro motivo-texto" id="motivoTexto-2"></p>
+         </div>
+                    </div><br>
+                    
+                    <div class="metade">
+                        <div class="itens">
+                            <p class="claro">Validade do EPI</p>
+                            
+                        </div>
+                        <div class="itens">
+                            <p class="claro">CA (Certificado de Aprovação)</p>
+                            
+                        </div>
+                        
+                        <div id="">
+                            <p class="claro">Motivo da Recusa</p>  
+                        </div>
+
+                    </div>    
+                </div>
+                </div>
+                
+                <div id="divRecusa-2" class="divRecusa" style="display:none">
+                
+                    <textarea id="motivo-2" placeholder="Digite o motivo da recusa..."></textarea>
+                    
+                    <div class="botoesRecusa">
+                        <button onclick="cancelarRecusa(2)"
+                        class="buttonRecusar"  type="button">Cancelar
+                    </button>
+                    
+                    
+                    <button
+                        onclick="salvarRecusa(2)"
+                         class="buttonAprovar" type="button">Salvar
+                        </button>
+                    </div>
+                    
+                </div>
+                
+
+                <div id="botoes-2" class="botoes">
+                    <button onclick="mostrarRecusa(2)" 
+                    class="buttonRecusar"   type="button">Recusar
+                    <i id="iconeR" class="ri-close-circle-line"></i>
+                </button>                
+                
+                <button onclick="aprovarSolicitacao(2)"
+                class="buttonAprovar" type="button">Aprovar 
+                <i id="iconeA" class="ri-checkbox-circle-line"></i>
+            </button>
+        </div>
+    </div>
+</div>
+</section>
+</main>
+
+<script src=""></script>
+<script src="./script/aprovar.js"></script>
+<script src="/script/cadastrousuario.js"></script>
+</body>
+</html>

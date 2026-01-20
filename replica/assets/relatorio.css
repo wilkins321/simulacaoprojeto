@@ -1,0 +1,117 @@
+        .container {
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        #relatorio{
+            padding: 10px;
+        }
+
+        #icone{
+            font-size: 3vw;
+            background-color: #1f3fbf;
+            padding: 10px;
+            border-radius: 10px;
+            color: #f39c12;
+            height: auto;
+        }
+
+        #caixa1{
+            display: flex;
+            flex-direction: row;
+            justify-items: center;
+            gap: 1vw;
+        }
+
+        #caixa2{
+            padding: 20px;
+        
+            border-radius: 10px;
+            display: flex;
+            gap: 1vw;
+            background-color: #fff;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #666;
+            flex-grow: 1;
+        }
+
+        .card button {
+            margin-top: 15px;
+            padding: 10px;
+            border: none;
+            background: #1f3fbf;
+            color: #fff;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .card button:hover {
+            background: #162f8a;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @media(min-width: 344px) and (max-width: 1024px){
+            #icone{
+               height: auto;
+                padding: 10px;
+                font-size: 5vw;
+            }
+
+            h1{
+                font-size: 7vw;
+            }
+
+            h2{
+                font-size: 5vw;
+            }
+
+            #paragrafo{
+                font-size: 2.7vw;
+            }
+
+            .cabecario{
+                width: 100%;
+            }
+
+            section{
+                width: 100%;
+            }
+
+            #caixa1{
+                width: 100%;
+            }
+        }

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"rel="stylesheet"/>
+    <link rel="stylesheet" href="./assets/cadastrousuario.css">
+    <link rel="icon" href="/imagens/logo.jpeg">
+    <link rel="stylesheet" href="./assets/entregadevolu.css">
+    <title>Entrega/devolucao</title>
+</head>
+<body>
+    <main>
+
+        <aside >
+            <div class="logo">
+                <img src="./imagens/logo.jpeg" alt="logo"><P>ControlSafe</P>
+            </div>
+            <br><br>
+    <div class="opcao">
+                <i id="gestao" class="ri-group-line"></i><a href="/cadastroususario.html"><h5>Gestão de usuário</h5></a>
+            </div>
+            <br>
+            <div class="opcao">
+                <i class="ri-thumb-up-line"></i><a href="./cadastroepi.html"><h5>Cadastro de EPIs</h5></a> 
+            </div>  
+            <br>             
+            <div class="opcao">
+                <i class="ri-survey-line"></i><a href="./gerensolicitaepi.html"><h5>gerenciar solicitações</h5></a> 
+            </div class="opcao">        
+                    <br>
+                    <div class="opcao">
+                        <i class="ri-box-3-line"></i><a href="./entregadevolu.html"><h5>registrar entrega/devolução</h5> </a>
+                    </div> 
+                    <br>        
+        <div class="opcao">
+            <i class="ri-dashboard-line"></i><a href="./relatorios.html"><h5>relatório</h5></a> 
+        </div>
+                <br>
+        <div class="opcao">
+            <i class="ri-graduation-cap-line"></i><a href="./treinamento.html"><h5>Treinamentos</h5></a>
+        </div>        
+        <br>
+        <div class="opcao">
+            <i class="ri-group-line"></i><a href="./desativar.html"><h5>Desativar usuário</h5></a>
+        </div> 
+<button class="alterarSenha" onclick="abrirModal()">Alterar senha</button>
+ <div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">&times;</span>
+ <div class="senha"><i id="redefinir" class="ri-shield-keyhole-line"></i><h2>Redefinir Senha</h2>
+ </div>   
+    <p>Atualize sua senha para manter sua conta segura</p>
+<form action="">
+    <label for="">Senha Atual<span class="required">*</span></label>
+    <input required type="text" placeholder="Digite sua senha atual"/>
+    <br>
+    <label for="">Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Digite a nova senha">
+    <br>
+    <label for="">Confirmar Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Confirme sua nova senha">
+    <div class="requisito"><h4>Requisitos de Segurança</h4><br>
+        <h6>* Mínimo de 6 carácteres</h6>
+   </div>
+    
+    <button  type="submit" class="btn"><i class="ri-shield-keyhole-line"></i>Redefinir Senha</button>
+</form>
+  </div>
+</div>
+            </aside>
+            <section>
+                
+                <div class="cabecario">
+                    <i id="notifica" class="ri-notification-2-line"></i>
+                    <i id="usuario" class="ri-account-circle-2-fill"></i><p>Master<br>sistema
+                    </p>
+                </div>
+                <div id="entrega">
+                    <div id="icone">
+                        <i id="icon" class="ri-box-3-line"></i>
+                        <div>
+                            <h1>Registrar Entrega / Devolução de EPIs</h1>
+                            <p class="subtitle">Gerencie entregas e devoluções com confirmação do colaborador.
+                            </p>
+                        </div>
+                    </div>
+                    
+<!-- CARDS -->
+<div class="cards">
+    <div class="card entrega">
+        <h3>Entregas Pendentes</h3>
+        <div class="numero" id="entregasPendentes">3</div>
+    </div>
+    
+    <div class="card devolucao">
+        <h3>Devoluções Pendentes</h3>
+        <div class="numero" id="devolucoesPendentes">3</div>
+    </div>
+    
+    <div class="card atraso">
+        <h3>Devoluções em Atraso</h3>
+        <div class="numero" id="devolucoesAtraso">1</div>
+    </div>
+</div>
+
+<!-- ALERTA -->
+<div class="alerta">
+    ⚠ Existem EPIs com devolução em atraso. Entre em contato com os colaboradores.
+</div>
+
+<!-- BUSCA -->
+<div class="busca">
+    <input type="text" id="busca" placeholder="Buscar por nome, matrícula ou EPI..." onkeyup="filtrar()">
+</div>
+
+<!-- LISTA -->
+<div class="lista" id="lista">
+    
+    <div class="item" data-nome="Wilkins Lacerda" data-matricula="1001" data-epi="Capacete" data-status="entrega">
+        <div class="info">
+            <strong>Wilkins Lacerda</strong>
+            <span>Matrícula: 1001 | Produção</span>
+            <span>Itens: 3 EPIs</span>
+        </div>
+        <button onclick="registrarEntrega(this)">Registrar Entrega</button>
+    </div>
+    
+    <div class="item" data-nome="Maize Costa" data-matricula="1003" data-epi="Luva" data-status="devolucao">
+        <div class="info">
+            <strong>Maize Costa</strong>
+            <span>Matrícula: 1003 | ADM</span>
+            <span>Itens: 2 EPIs</span>
+        </div>
+        <button class="devolver" onclick="registrarDevolucao(this)">Registrar Devolução</button>
+    </div>
+    
+    <div class="item" data-nome="Alana Mangieri" data-matricula="1006" data-epi="Bota de cristal" data-status="atrazo">
+        <div class="info">
+            <strong>Alana Mangieri</strong>
+            <span>Matrícula: 1006 | Coordenação</span>
+            <span>Itens: 1 EPI (Atraso)</span>
+        </div>
+        <button class="devolver" onclick="registrarDevolucao(this)">Registrar Devolução</button>
+    </div>
+</div>
+</div>
+</section>
+</main>
+<script src="/script/cadastrousuario.js"></script>
+<script src="./script/entregadevolu.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+#entrega{
+    padding: 10px;
+}
+
+#icone{
+    display: flex;
+    gap: 10px;
+}
+
+#icon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 3vw;
+    background-color: #1e3fa6;
+    border-radius: 10px;
+    width: auto;
+    height: 10vh;
+    padding: 10px;
+    color: #f39c12;
+    }
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.08);
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.card .numero {
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.entrega { border-left: 5px solid #3498db; }
+.devolucao { border-left: 5px solid #f1c40f; }
+.atraso { border-left: 5px solid #e74c3c; }
+
+/* ALERTA */
+.alerta {
+    background: #fdecea;
+    color: #a94442;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* BUSCA */
+.busca {
+    margin-bottom: 15px;
+}
+
+.busca input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* LISTA */
+.lista {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.08);
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.info strong {
+    display: block;
+}
+
+.info span {
+    font-size: 13px;
+    color: #666;
+}
+
+button {
+    background: #3498db;
+    border: none;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.devolver {
+    background: #f39c12;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+@media(min-width: 344px) and (max-width: 1024px){
+    h1{
+        font-size: 4vw;
+    }
+
+    #icon{
+        height: 5vh;
+        font-size: 5vw;
+    }
+    h3{
+        text-align: center;
+    }
+
+    .numero{
+        text-align: center;
+    }
+}

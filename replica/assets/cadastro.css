@@ -1,0 +1,170 @@
+
+label {
+    font-weight: bold;
+}
+
+#icone{
+    display: flex;
+    gap: 1vw;
+}
+
+#ico{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 2vw;
+    background: #1e3fa6;
+    border-radius: 10px;
+    width: 4vw;
+    padding: 10px;
+    color: #f39c12;
+    margin-bottom: 2vh;
+}
+
+/* Conteúdo */
+.content {
+    flex: 1;
+    padding: 1vw
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.column label {
+    display: block;
+    font-size: 13px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.required {
+    color: red;
+}
+
+/* Títulos das seções */
+.section-title {
+    color: #1e3fa6;
+    font-size: 15px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.section-title {
+    display: inline-block;
+    color: #1e3fa6;
+    font-size: 15px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background-color: #f59e0b;
+}
+
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+small {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* Ações */
+.actions {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.btn-cancel {
+    background-color: #e5e7eb;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #1e3fa6;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media(min-width: 344px) and (max-width: 1024px){
+    h1{
+        font-size: 4vw;
+    }
+
+    body{
+        width: auto;
+    }
+
+    .card{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #epiForm{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .subtitle{
+        font-size: 3vw;
+    }
+
+    #ico{
+        padding: 10px;
+        height: 10vw;
+        font-size: 4vw;
+        width: 10vw;
+    }
+
+    #icone{
+        gap: 3vw;
+    }
+}

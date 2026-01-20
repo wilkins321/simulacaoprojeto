@@ -1,0 +1,408 @@
+
+#solicitado{
+    padding: 10px;
+}
+
+#geral{
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
+}
+
+.topo{
+    display: flex;
+    margin-bottom: 35px;
+}
+.topo h1{
+    font-size: 3vw;
+}
+.topo .nomes{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nomes p{
+    font-size: 15px;
+    color: #6b7280;
+}
+#ia{
+    align-items: center;
+    display: flex;
+    border-radius: 13px;
+    background-color: #1e3fa6;
+    color: #f59e0b;
+    padding: 9px 14px;
+    margin-right: 15px;
+    font-size: 30px;
+}
+
+
+
+
+.resumo {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+    /*flex-wrap: wrap;*/
+}
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 16px;
+    width: 50%;
+    gap: 17px;
+}
+.recuar{
+    gap: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+strong{
+    font-size: 20px;
+}
+#iconeTotal{
+    font-size: 30px;
+    color: rgb(124, 124, 124);
+}
+#iconePendente{
+    font-size: 30px;
+    color: #dfc149
+}
+#iconeAprovado{
+    font-size: 30px;
+    color: #3aa861
+}
+#iconeRecusado{
+    font-size: 30px;
+    color: #c54545
+}
+
+.total {
+    border: 2px solid #c7d2fe;
+}
+
+.pendente {
+    border: 2px solid #ceb243;
+}
+
+.aprovado {
+    border: 2px solid #48ca76;
+}
+
+.recusado {
+    border: 2px solid #d64d4d;
+}
+
+
+
+.pesquisa{
+    display: flex;
+    justify-content: space-between;
+    height: 11vh;
+    padding: 15px;
+    gap: 15px;
+    border-radius: 12px;
+    background-color: white;
+    margin-bottom: 25px;
+    border: #d6d6d6 1px solid;
+}
+.buscar {
+    display: flex;
+    align-items: center;
+    border: #d6d6d6 1px solid;
+    border-radius: 12px;
+    width: 100%;
+    height:auto;
+}
+.buscar:focus-within {
+    border: 2px solid #007bff;
+}
+
+.buscar input{
+    width: 100%;
+    height: auto;
+    border: none;
+    font-size: 16px;
+    border-radius: 12px;
+    outline: none;
+    box-shadow: none;
+}
+#iconePesquisar{
+    color: #666666;
+    font-size: 19px;
+    margin-right: 7px;
+    margin-left: 7px;
+    
+}
+
+#iconeFiltrar{
+    color: #666666;
+    font-size: 19px;
+    margin-right: 7px;
+    margin-left: 7px;
+}
+.buscar select {
+    height: auto;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    border-radius: 12px;
+}
+.buscar form {
+    height: auto;
+    width: 100%;
+    padding-right: 5px;
+}
+
+
+
+
+.solicitacao-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: #d6d6d6 1px solid;
+}
+.solicitacao-card:hover{
+    box-shadow: 5px 5px 10px rgba(134, 134, 134, 0.5);
+}
+
+.header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.status {
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.status.aprovado {
+    background: #b5ffcf;
+    color: #0f5229;
+}
+
+.status.pendente {
+    background: #ffea98;
+    color: #853809;
+}
+
+.status.recusado {
+    background: #f7444463;
+    color: #991b1b;
+}
+
+.info {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #686868;
+}
+
+.conteudo {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    background: #f7f8fa;
+    border-radius: 14px;
+    padding: 15px;
+}
+.itens{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.metade{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 50%;
+}
+.claro{
+    font-size: 14px;
+    color: #686868;
+}
+
+
+
+.ocultado{
+    display: none;
+}
+
+.divRecusa{
+    display:none;
+    margin-top: 20px;
+}
+textarea{
+    width: 100%;
+    height: 11vh;
+    resize: vertical;
+    border: 2px solid #991b1bbd;
+    padding: 10px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.botoesRecusa{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 15px;
+}
+.botoesRecusa button{
+    padding: 8px 28px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+
+
+.botoes{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 15px;
+}
+.botoes button{
+    padding: 8px 28px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+.buttonRecusar{
+    background-color: white;
+    border: 2px solid #d64d4d;
+    color: #991b1b;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#iconeR{
+    font-size: 20px;
+    color: #991b1b
+}
+.buttonRecusar:hover{
+    background: #e40d0d6e;
+}
+
+.buttonAprovar{
+    background-color: #237442;
+    border: 2px solid #237442;
+    color: white;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#iconeA{
+    font-size: 20px;
+    color: white
+}
+.buttonAprovar:hover{
+    background: #10572b;
+}
+
+
+
+@media(min-width: 344px) and (max-width: 1024px) {
+
+
+main{
+    height: auto;
+    width: vw;
+}
+
+.pesquisa{
+    margin-bottom: 1vh;
+    margin: 2vw;
+    width: auto;
+}
+.solicitacao-card{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin: 2vw;
+}
+
+#botoes-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#botoes-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#totals{
+    font-size: 5vw;
+}
+
+
+#totalp{
+    font-size: 5vw;
+
+}
+
+#totala{
+    font-size: 5vw;
+}
+
+
+#totalr{
+    font-size: 5vw;
+}
+
+#card1{
+    width: 74vw;
+}
+#card2{
+    width: 74vw;
+}
+
+#card3{
+    width: 74vw;
+}
+
+#card4{
+    width: 74vw;
+}
+.cabecario{
+    width: 100%;
+}
+
+section{
+    width: 100%;
+}
+
+#geral{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1vh;
+}
+
+.nomes > p{
+    font-size: small;
+}
+        
+}
+
+

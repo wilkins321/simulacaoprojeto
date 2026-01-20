@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="./assets/cadastrousuario.css">
+    <link rel="icon" href="/imagens/logo.jpeg">
+    <link rel="stylesheet" href="./assets/desativarusuario.css">
+    <title>Desativar Usuário</title>
+</head>
+<body>
+    <main>
+
+        <aside >
+            <div class="logo">
+                <img src="./imagens/logo.jpeg" alt="logo"><P>ControlSafe</P>
+            </div>
+            <br><br>
+         <div class="opcao">
+                <i id="gestao" class="ri-group-line"></i><a href="/cadastroususario.html"><h5>Gestão de usuário</h5></a>
+            </div>
+            <br>
+            <div class="opcao">
+                <i class="ri-thumb-up-line"></i><a href="./cadastroepi.html"><h5>Cadastro de EPIs</h5></a> 
+            </div>  
+            <br>             
+            <div class="opcao">
+                <i class="ri-survey-line"></i><a href="./gerensolicitaepi.html"><h5>gerenciar solicitações</h5></a> 
+            </div class="opcao">        
+                    <br>
+                    <div class="opcao">
+                        <i class="ri-box-3-line"></i><a href="./entregadevolu.html"><h5>registrar entrega/devolução</h5> </a>
+                    </div> 
+                    <br>        
+        <div class="opcao">
+            <i class="ri-dashboard-line"></i><a href="./relatorios.html"><h5>relatório</h5></a> 
+        </div>
+                <br>
+        <div class="opcao">
+            <i class="ri-graduation-cap-line"></i><a href="./treinamento.html"><h5>Treinamentos</h5></a>
+        </div>        
+        <br>
+        <div class="opcao">
+            <i class="ri-group-line"></i><a href="./desativar.html"><h5>Desativar usuário</h5></a>
+        </div>  
+<button class="alterarSenha" onclick="abrirModal()">Alterar senha</button>
+ <div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">&times;</span>
+ <div class="senha"><i id="redefinir" class="ri-shield-keyhole-line"></i><h2>Redefinir Senha</h2>
+ </div>   
+    <p>Atualize sua senha para manter sua conta segura</p>
+<form action="">
+    <label for="">Senha Atual<span class="required">*</span></label>
+    <input required type="text" placeholder="Digite sua senha atual"/>
+    <br>
+    <label for="">Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Digite a nova senha">
+    <br>
+    <label for="">Confirmar Nova Senha<span class="required">*</span></label>
+    <input required type="password" placeholder="Confirme sua nova senha">
+    <div class="requisito"><h4>Requisitos de Segurança</h4><br>
+        <h6>* Mínimo de 6 carácteres</h6>
+   </div>
+    
+    <button  type="submit" class="btn"><i class="ri-shield-keyhole-line"></i>Redefinir Senha</button>
+</form>
+  </div>
+</div>
+            </aside>
+            <section>
+                <div class="cabecario">
+                    <i id="notifica" class="ri-notification-2-line"></i>
+                    <i id="usuario" class="ri-account-circle-2-fill"></i><p>Master<br>sistema
+                    </p>
+                </div>
+                
+                <div class="container">
+
+                  <div id="desativar">
+                    <div id="desati">
+                      <i id="icone" class="ri-group-line"></i>
+                      <div id="caixad">
+                       <h2>Desativar Usuários</h2>
+                        <p>Gerencie o acesso de usuários que deixaram a empresa</p>
+                      </div>
+                    </div>
+                    
+                    <!-- Cards -->
+                    <div class="cards">
+                      <div class="card ativo">
+                        <i class="ri-user-follow-line"></i>
+                        <div>
+                          <span>Usuários Ativos</span>
+                          <strong id="ativos">0</strong>
+                        </div>
+    </div>
+    
+    <div class="card inativo">
+      <i class="ri-user-unfollow-line"></i>
+      <div>
+        <span>Usuários Desativados</span>
+        <strong id="inativos">0</strong>
+      </div>
+    </div>
+    
+    <div class="card total">
+      <i class="ri-group-line"></i>
+      <div>
+        <span>Total de Usuários</span>
+        <strong id="total">0</strong>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Filtros -->
+  <div class="filters">
+    <input type="text" id="busca" placeholder="Nome matrícula ou e-mail">
+    <select id="setor">
+      <option value="">Todos os Setores</option>
+      <option>TI</option>
+      <option>RH</option>
+      <option>Financeiro</option>
+    </select>
+    <select id="status">
+      <option value="">Todos</option>
+      <option value="Ativo">Ativos</option>
+      <option value="Inativo">Desativados</option>
+    </select>
+  </div>
+  
+  <!-- Tabela -->
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Matrícula</th>
+        <th>Email</th>
+        <th>Setor</th>
+        <th>Status</th>
+        <th>Ação</th>
+      </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+  </table>
+
+</div>
+</div>
+</section>
+</main>
+<script src="/script/cadastrousuario.js"></script>
+<script src="./script/desativarususario.js"></script>
+</body>
+</html>
